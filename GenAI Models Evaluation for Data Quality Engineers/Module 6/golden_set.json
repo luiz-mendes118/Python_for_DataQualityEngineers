@@ -1,0 +1,77 @@
+{
+  "description": "Golden evaluation set for the DIAL video-transcript RAG. Each item has a question, a short ground-truth answer, and source_id = the transcript (video) that contains the answer. source_id is the relevance label for retrieval metrics.",
+  "questions": [
+    {
+      "id": 1,
+      "question": "What does the acronym DIAL stand for?",
+      "answer": "Deterministic Integrator of Applications and LLMs.",
+      "source_id": "2DlK5iMJLFk"
+    },
+    {
+      "id": 2,
+      "question": "What are the two commands available in the DIAL Excel plug-in?",
+      "answer": "list models and ask.",
+      "source_id": "ifPvHvnWgAc"
+    },
+    {
+      "id": 3,
+      "question": "What does the PII masking interceptor do in DIAL?",
+      "answer": "It anonymizes any content detected as personally identifiable information (PII), replacing it with a safe placeholder before the request reaches the LLM.",
+      "source_id": "h10E14kXlOI"
+    },
+    {
+      "id": 4,
+      "question": "Which organization did EPAM collaborate with to build StatGPT?",
+      "answer": "The International Monetary Fund (IMF).",
+      "source_id": "C7Eq8IihRL4"
+    },
+    {
+      "id": 5,
+      "question": "What does DIAL Web RAG combine retrieval-augmented generation with?",
+      "answer": "Cloud/web search APIs, to search the web and feed the results to RAG.",
+      "source_id": "eYrrCegf-SI"
+    },
+    {
+      "id": 6,
+      "question": "In DIAL, what are Quick Apps compared to?",
+      "answer": "OpenAI's GPTs — low-code apps you can quickly create and share.",
+      "source_id": "Y7xbH6088EI"
+    },
+    {
+      "id": 7,
+      "question": "What are the four top-level abstractions in the DIAL config?",
+      "answer": "Add-ons, assistants, applications, and models.",
+      "source_id": "VWpn7M0bXaQ"
+    },
+    {
+      "id": 8,
+      "question": "Why does the RAG Evaluation Toolkit focus on evaluating the retrieval part?",
+      "answer": "Because retrieval is more quantifiable — if the retriever misses the needed facts, the model can only answer correctly by luck.",
+      "source_id": "HYg_L2dxu6U"
+    },
+    {
+      "id": 9,
+      "question": "What do DIAL Code Apps let users do?",
+      "answer": "Edit, deploy, and run their own Python applications directly in DIAL without managing hosting or scalability.",
+      "source_id": "oysFwinnox4"
+    },
+    {
+      "id": 10,
+      "question": "What model access is required to deploy DIAL from the AWS Marketplace?",
+      "answer": "Amazon Bedrock model access, granted via an IAM role.",
+      "source_id": "vE6mLwR6IGM"
+    },
+    {
+      "id": 11,
+      "question": "What file formats can a DIAL conversation be exported to?",
+      "answer": "JSON or ZIP.",
+      "source_id": "ywmzhAuFMaI"
+    },
+    {
+      "id": 12,
+      "question": "What does the DIAL Unified API help developers avoid?",
+      "answer": "Vendor lock-in and the need for a separate protocol per integration.",
+      "source_id": "PqIHlRKQMkw"
+    }
+  ]
+}

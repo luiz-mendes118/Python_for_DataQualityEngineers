@@ -1,0 +1,4 @@
+anthropic>=2.6
+jsonschema>=4.20
+pytest>=8
+mcp>=2.0   # Lab 3 server only; tests for the pure logic don't need it

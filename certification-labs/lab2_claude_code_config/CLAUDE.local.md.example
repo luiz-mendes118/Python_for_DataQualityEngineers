@@ -1,0 +1,3 @@
+<!-- Copy to CLAUDE.local.md (git-ignored). Personal, per-project overrides. -->
+- I prefer short answers.
+- My local DB is at postgres://localhost:5432/dq_dev

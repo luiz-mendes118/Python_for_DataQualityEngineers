@@ -1,0 +1,6 @@
+# Module 6 — RAG Evaluation. Local, offline stack (no cloud, no API keys).
+# Reuse the Python 3.12 venv from Module 1, then: pip install -r requirements.txt
+# Generation + judge + embeddings all run on local Ollama (llama3.2 + nomic-embed-text).
+ollama==0.6.2
+numpy==2.5.2
+pandas==3.0.5

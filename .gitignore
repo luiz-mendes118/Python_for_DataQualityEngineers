@@ -14,3 +14,10 @@ __pycache__/
 
 # macOS system files
 .DS_Store
+# certification-labs
+certification-labs/sessions/
+CLAUDE.local.md
+
+# secrets
+.env
+certification-labs/.env

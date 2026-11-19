@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "dq-tools": {
+      "command": "python",
+      "args": ["../lab3_mcp_tools/server.py"],
+      "env": { "DQ_ENV": "${DQ_ENV:-dev}" }
+    }
+  }
+}

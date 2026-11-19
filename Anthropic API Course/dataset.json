@@ -1,0 +1,11 @@
+[
+  {
+    "task": "Write a Python function that extracts the AWS region from an S3 bucket URL. The function should take a URL like 's3://bucket-name.s3.us-west-2.amazonaws.com/key' and return 'us-west-2'."
+  },
+  {
+    "task": "Create a JSON object that represents an AWS Lambda environment variables configuration with keys for DATABASE_URL, AWS_REGION, and LOG_LEVEL set to appropriate example values."
+  },
+  {
+    "task": "Write a regex pattern that matches valid AWS IAM role ARNs in the format 'arn:aws:iam::123456789012:role/RoleName' and captures the account ID and role name separately."
+  }
+]
